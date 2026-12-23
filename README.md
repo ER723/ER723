@@ -14,4 +14,4 @@ Career changer building toward a **Tier 1 SOC Analyst** role. I practise the dai
 ## Lab
 OSSEC on Kali (VirtualBox) and a Wazuh/Docker pipeline on a Mac, all on free tools. Practice alerts and platform labs are labelled as lab work, not production incidents.
 
-📫 Contact: [Cyberr profile](https://cyberr.ai/u/er723)
+📫 Contact: asukmana723@gmail.com · [Cyberr profile](https://cyberr.ai/u/er723)
