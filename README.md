@@ -1,6 +1,6 @@
 # Hi, I'm Anggasukmana Adisastra 👋
 
-Career changer building toward a **Tier 1 SOC Analyst** role. I practise the daily loop (watch the queue, investigate, decide, document or escalate) on free tools and publish my write-ups.
+Career changer building toward a **Tier 1 SOC Analyst** role. I practise the daily loop (watch the queue, investigate, decide, document or escalate) on free tools and publish my write-ups. The loop combines private automation for the repetitive parts with my own investigation and decisions, and each write-up says which is which.
 
 **Open to Tier 1 SOC / security analyst roles, remote. Based in Indonesia (UTC+8).**
 
