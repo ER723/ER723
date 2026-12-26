@@ -6,7 +6,6 @@ Career changer building toward a **Tier 1 SOC Analyst** role. I practise the dai
 
 ## Start here
 - 📝 [soc-investigations](https://github.com/ER723/soc-investigations): analyst-style tickets, including two Splunk BOTS v1 investigations (web defacement, Cerber ransomware), a phishing email analysis and an OSSEC alert triage
-- ⚙️ [soc-pipeline](https://github.com/ER723/soc-pipeline): zero-cost Tier 1 to Tier 2 alert escalation pipeline (Wazuh, Python, Docker) with an analyst desk for queue sorting, tickets and optional IP/hash lookups
 - 🛡️ [detection-as-code](https://github.com/ER723/detection-as-code): ATT&CK-mapped Sigma rules with CI tests
 - 🔍 [soc-log-analyser](https://github.com/ER723/soc-log-analyser): parses auth.log and OSSEC alerts for Tier 1 triage
 - 📡 [recon-detector](https://github.com/ER723/recon-detector): detects port scans, ping sweeps and ARP scans
